@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Board {{ room }}</title><link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"></head>
+<body data-room="{{ room }}">
+<header><a href="/">Whiteboard</a><span>Room <b>{{ room }}</b> <button id="copy">Copy link</button></span>
+<span><span id="status">Connecting…</span>, <span id="users">0</span> active</span></header>
+<nav aria-label="Drawing tools">
+<button id="pencil" class="on">✏️ Pencil</button><button id="eraser">🧽 Eraser</button>
+<label>Color <input type="color" id="color" value="#14213d"></label>
+<label>Size <input type="range" id="size" min="1" max="60" value="5"><output id="sizeOut">5</output></label>
+<button id="undo">↶ Undo</button><button id="redo">↷ Redo</button><button id="clear">🗑️ Clear</button></nav>
+<p id="message" role="alert"></p>
+<main><canvas id="canvas" width="1600" height="900" aria-label="Shared drawing area"></canvas></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.7.5/socket.io.min.js"></script>
+<script src="{{ url_for('static', filename='js/board.js') }}"></script></body></html>

@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Join a whiteboard</title><link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"></head>
+<body class="lobby"><main><h1>Draw together, live.</h1><p>Start a board and share its link, or join with a room code.</p>
+<a class="primary" href="{{ url_for('board', room=new_room) }}">Create a new board</a>
+<form><label for="room">Room code</label><div><input id="room" name="room" required minlength="3" maxlength="30" pattern="[A-Za-z0-9\-]+"><button>Join board</button></div></form>
+{% if error %}<p role="alert">Use 3 to 30 letters, numbers or hyphens.</p>{% endif %}</main></body></html>

@@ -1,0 +1,13 @@
+:root{--ink:#14213d;--accent:#3a46d4;--desk:#e9ecf5;--line:#cdd3e4}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 "Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--desk)}
+header,nav{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:10px 20px;background:#fff}
+header a{font-weight:700;color:var(--ink);text-decoration:none}
+nav{justify-content:center;border-block:1px solid var(--line)}
+button,input,.primary{font:inherit}button,.primary{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:8px;padding:7px 12px;cursor:pointer}
+button.on,.primary{background:var(--accent);border-color:var(--accent);color:#fff;text-decoration:none}
+label{display:inline-flex;gap:8px;align-items:center}output{width:2ch}
+main{padding:16px}canvas{display:block;width:100%;max-width:calc((100vh - 170px)*16/9);min-width:280px;aspect-ratio:16/9;margin:auto;background:#fff;box-shadow:0 8px 28px #14213d22;touch-action:none;cursor:crosshair}
+#message{margin:0;text-align:center;color:#a3152b}
+.lobby main{max-width:480px;margin:12vh auto;padding:28px;background:#fff;border-radius:16px}
+.lobby h1{line-height:1.15}.lobby form{margin-top:24px}.lobby form label{display:block}.lobby form div{display:flex;gap:8px}
+.lobby input{flex:1;min-width:0;padding:7px;border:1px solid var(--line);border-radius:8px}
